@@ -1,0 +1,17 @@
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\prueba_capas.exe.config
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\prueba_capas.exe
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\prueba_capas.pdb
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\CapaEntidad.dll
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\CapaNegocios.dll
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\CapaDatos.dll
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\CapaEntidad.pdb
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\CapaNegocios.pdb
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\bin\Debug\CapaDatos.pdb
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\obj\Debug\prueba_capas.frmLogin.resources
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\obj\Debug\prueba_capas.Properties.Resources.resources
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\obj\Debug\prueba_capas.exe
+C:\Users\jossq\source\repos\prueba_capas\prueba_capas\obj\Debug\prueba_capas.pdb

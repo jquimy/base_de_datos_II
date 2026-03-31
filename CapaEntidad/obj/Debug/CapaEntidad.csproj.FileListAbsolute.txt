@@ -1,0 +1,6 @@
+C:\Users\jossq\source\repos\prueba_capas\CapaEntidad\bin\Debug\CapaEntidad.dll
+C:\Users\jossq\source\repos\prueba_capas\CapaEntidad\bin\Debug\CapaEntidad.pdb
+C:\Users\jossq\source\repos\prueba_capas\CapaEntidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+C:\Users\jossq\source\repos\prueba_capas\CapaEntidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\jossq\source\repos\prueba_capas\CapaEntidad\obj\Debug\CapaEntidad.dll
+C:\Users\jossq\source\repos\prueba_capas\CapaEntidad\obj\Debug\CapaEntidad.pdb
